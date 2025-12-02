@@ -1,0 +1,14 @@
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.GeneratedMSBuildEditorConfig.editorconfig
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.AssemblyInfoInputs.cache
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.AssemblyInfo.cs
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.csproj.CoreCompileInputs.cache
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\bin\Debug\net8.0\LAB2_CarSpeed_13.exe
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\bin\Debug\net8.0\LAB2_CarSpeed_13.deps.json
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\bin\Debug\net8.0\LAB2_CarSpeed_13.runtimeconfig.json
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\bin\Debug\net8.0\LAB2_CarSpeed_13.dll
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\bin\Debug\net8.0\LAB2_CarSpeed_13.pdb
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.dll
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\refint\LAB2_CarSpeed_13.dll
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.pdb
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\LAB2_CarSpeed_13.genruntimeconfig.cache
+D:\DargoOverlord\LAB2_CarSpeed_13\LAB2_CarSpeed_13\obj\Debug\net8.0\ref\LAB2_CarSpeed_13.dll
